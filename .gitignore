@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local data files (optional: keep examples if you want)
+*.xlsx
+*.csv
+
+# Logs
+*.log
+
+# IDE/editor folders
+.vscode/
+.idea/
